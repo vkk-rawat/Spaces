@@ -1,0 +1,3 @@
+#!/bin/sh
+# Use npm's Node executable even if an ancestor project adds a node shim to PATH.
+exec "${npm_node_execpath:-node}" "$@"

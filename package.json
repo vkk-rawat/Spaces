@@ -1,0 +1,27 @@
+{
+  "name": "chat-rooms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple real-time chat rooms app",
+  "main": "server.js",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "cd . && \"./scripts/npm-node\" server.js",
+    "test": "cd . && \"./scripts/npm-node\" --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "socket.io-client": "^4.8.1"
+  },
+  "overrides": {
+    "engine.io-client": {
+      "ws": "^8.23.1"
+    }
+  }
+}
