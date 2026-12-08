@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: chat-rooms
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    disk:
+      name: chat-rooms-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CHATROOMS_DB_PATH
+        value: /var/data/chatrooms.sqlite

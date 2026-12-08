@@ -34,3 +34,7 @@ npm test
 ```
 
 The tests start isolated servers and use temporary databases. Real Socket.IO clients exercise delivery, room isolation, validation, and the history limit. The browser test uses separate Chrome or Chromium sessions to exercise the app. Set `CHROME_BIN` to the browser executable if it is installed outside the paths detected by the test. The browser check is skipped when no supported browser is found.
+
+## Deploy to Render
+
+The `render.yaml` Blueprint configures a Node.js web service with a persistent disk for the SQLite database. In Render, create a new Blueprint Instance from this repository and select the `main` branch. The service uses Render's paid Starter plan because persistent disks aren't available on free web services. Keep the disk mounted at `/var/data`; the database path is configured as `/var/data/chatrooms.sqlite`.
