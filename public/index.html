@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+    <meta name="theme-color" content="#f6f5f2">
+    <title>Chat Rooms</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main id="app" class="page-shell"></main>
+    <dialog id="create-dialog" class="dialog-card" aria-labelledby="create-title">
+      <form id="create-form" method="dialog">
+        <h2 id="create-title">Create a chatroom</h2>
+        <label for="room-name">Room name</label>
+        <input id="room-name" name="roomName" maxlength="60" autocomplete="off" placeholder="e.g. Weekend plans" required>
+        <p id="create-error" class="form-error" aria-live="polite"></p>
+        <div class="dialog-actions">
+          <button id="cancel-create" class="button button-quiet" type="button">Cancel</button>
+          <button class="button button-dark" type="submit">Create &amp; Join</button>
+        </div>
+      </form>
+    </dialog>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
